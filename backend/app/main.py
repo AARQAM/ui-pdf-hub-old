@@ -16,7 +16,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.config import settings
-from app.routers import info
+from app.routers import info, organize
 from app.utils.errors import PDFHubError
 from app.utils.files import cleanup_old_workspaces
 
@@ -89,5 +89,5 @@ async def root():
 
 
 # Setiap milestone menambah satu router baru ke tuple ini.
-for module in (info,):
+for module in (info, organize):
     app.include_router(module.router, prefix="/api")
