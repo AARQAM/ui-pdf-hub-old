@@ -16,7 +16,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.config import settings
-from app.routers import info, organize, convert, edit, security, optimize, compare
+from app.routers import compare, convert, edit, info, optimize, organize, security
 from app.utils.errors import PDFHubError
 from app.utils.files import cleanup_old_workspaces
 
